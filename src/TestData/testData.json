@@ -1,0 +1,9 @@
+{
+   "login":{
+      "username":"standard_user",
+       "passward":"secret_sauce",
+       "item":"Sauce Labs Bike Light",
+       "item1":"Sauce Labs Backpack"
+    }
+
+}
